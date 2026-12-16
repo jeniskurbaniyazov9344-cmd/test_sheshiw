@@ -992,6 +992,21 @@ if (ENABLE_SELF_PING) {
   console.log('[Self-Ping] O\'chirilgan');
 }
 
+// Baza bo'sh bo'lsa, seed/ papkasidagi tayyor savollarni avtomatik yuklaydi.
+function seedDefaultTests() {
+  try {
+    if (readJSON(TESTS_FILE, []).length) return;
+    const seedFile = path.join(__dirname, 'seed', 'dmed_181_test.txt');
+    if (!fs.existsSync(seedFile)) return;
+    const { questions } = parseTestText(fs.readFileSync(seedFile, 'utf8'));
+    if (!questions.length) return;
+    writeJSON(TESTS_FILE, questions);
+    console.log(`[Seed] ${questions.length} ta tayyor savol yuklandi`);
+  } catch (err) {
+    console.error('[Seed xatosi]:', err.message);
+  }
+}
+
 async function start() {
   if (useMongo) {
     try {
@@ -1003,6 +1018,8 @@ async function start() {
   } else {
     console.log('[Storage] Fayl rejimi (MONGODB_URI sozlanmagan)');
   }
+
+  seedDefaultTests();
 
   app.listen(PORT, () => {
     console.log(`🚀 Server ${PORT}-portda ishga tushdi`);

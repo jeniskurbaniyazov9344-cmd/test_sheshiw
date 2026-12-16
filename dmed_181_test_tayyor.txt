@@ -1,0 +1,1809 @@
+Quyidagi qurilmalarning qaysi biri yordamida Internetga ulanish mumkin?
+====
+# Modem, router, mobil modem, Wi-Fi adapter
+====
+Monitor, proyektor, kolonka, mikrofon
+====
+Printer, skaner, plotter, veb-kamera
+====
+Klaviatura, sichqoncha, joystick, grafik planshet
+++++
+Kursorni harakatlantirish uchun qaysi qurilma ishlatiladi?
+====
+# Sichqoncha yoki klaviaturaning strelka tugmalari
+====
+Printer yoki skaner
+====
+Monitor yoki proyektor
+====
+Mikrofon yoki naushnik
+++++
+Skanner nima?
+====
+Raqamli faylni qog'ozga chop etuvchi qurilma
+====
+Tovushni yozib oluvchi va kuchaytiruvchi qurilma
+====
+# Qog'oz hujjat yoki suratni raqamli formatga aylantiruvchi qurilma
+====
+Kompyuter tarmog'ini simsiz tarqatuvchi qurilma
+++++
+Printer qaysi turga kiradi?
+====
+Kiritish (input) qurilmasi
+====
+Saqlash (storage) qurilmasi
+====
+# Chiqish (output) qurilmasi
+====
+Hisoblash (protsessor) qurilmasi
+++++
+Modem vazifasi nima?
+====
+Kompyuterning operativ xotirasini kengaytiradi
+====
+# Raqamli signalni analogga aylantirib internetga ulanishni ta'minlaydi
+====
+Ekrandagi tasvir sifatini yaxshilaydi
+====
+Ma'lumotlarni qattiq diskka arxivlaydi
+++++
+Operatsion tizimning asosiy vazifalaridan biri nima?
+====
+Faqat matnli hujjatlarni tahrirlash
+====
+Faqat internet sahifalarini ko'rsatish
+====
+# Resurslarni (CPU, xotira, disk, tarmoq) boshqarish
+====
+Kompyuter qismlarini ishlab chiqarish
+++++
+Operatsion tizimlar turlariga misol keltiring.
+====
+Word, Excel, PowerPoint, Access
+====
+Chrome, Firefox, Opera, Edge
+====
+# Desktop (Windows), Server (Windows Server), Mobil (Android/iOS), Real-Time (RTOS)
+====
+Intel, AMD, NVIDIA, Qualcomm
+++++
+Microsoft Word dasturi nima uchun ishlatiladi?
+====
+Elektron jadvalda hisob-kitob qilish uchun
+====
+# Matnli hujjatlarni yaratish, tahrirlash va formatlash uchun
+====
+Taqdimot slaydlarini tayyorlash uchun
+====
+Ma'lumotlar bazasini boshqarish uchun
+++++
+Wordda fayl kengaytmasi qanday?
+====
+.xlsx
+====
+.pptx
+====
+.pdf
+====
+# .docx
+++++
+Word dasturida yangi hujjat qanday yaratiladi?
+====
+Insert → New Page menyusidan
+====
+View → New Document menyusidan
+====
+Review → New File menyusidan
+====
+# File → New menyusidan
+++++
+Ctrl + B tugmalari nima vazifa bajaradi?
+====
+Matnni qiya (italic) qiladi
+====
+# Matnni qalin (bold) qiladi
+====
+Matnning tagiga chiziq (underline) chizadi
+====
+Matnni o'chirib tashlaydi
+++++
+Wordda shrift (font) o'lchami qayerdan sozlanadi?
+====
+# Home menyusidagi Font size qutisidan
+====
+Insert menyusidagi Page Number qutisidan
+====
+View menyusidagi Zoom qutisidan
+====
+Review menyusidagi Spelling qutisidan
+++++
+Sahifa raqamini qanday qo'shish mumkin?
+====
+Home → Font → Page Number opsiyasidan
+====
+# Word'da Insert → Page Number opsiyasidan
+====
+Review → Track Changes → Page Number opsiyasidan
+====
+View → Ruler → Page Number opsiyasidan
+++++
+Ctrl + S tugmalari nima uchun ishlatiladi?
+====
+# Hujjatni saqlash uchun
+====
+Hujjatni chop etish uchun
+====
+Hujjatni yopish uchun
+====
+Hujjatda matn qidirish uchun
+++++
+Wordda hujjatga rasmni qanday qo'shiladi?
+====
+# Insert → Picture menyusidan
+====
+Home → Paste Picture menyusidan
+====
+Review → Add Picture menyusidan
+====
+View → Picture Gallery menyusidan
+++++
+Ctrl + C va Ctrl + V nima vazifani bajaradi?
+====
+Ma'lumotni qirqib olish (cut) va o'chirish (delete)
+====
+Ma'lumotni saqlash (save) va chop etish (print)
+====
+# Ma'lumotni nusxalash (copy) va joylashtirish (paste)
+====
+Ma'lumotni qidirish (find) va almashtirish (replace)
+++++
+Word hujjatini qanday chop etiladi?
+====
+Insert → Print menyusidan
+====
+Home → Print Preview menyusidan
+====
+# File → Print menyusidan
+====
+Review → Print Settings menyusidan
+++++
+Wordda jadval (table) qanday qo'shiladi?
+====
+Home → Table menyusidan
+====
+Review → Table menyusidan
+====
+# Insert → Table menyusidan
+====
+View → Table menyusidan
+++++
+Hujjatni qanday saqlash mumkin?
+====
+Ctrl + P yoki menyuda "Print" opsiyasini tanlash orqali
+====
+Ctrl + Z yoki menyuda "Undo" opsiyasini tanlash orqali
+====
+# Ctrl + S yoki menyuda "Save" opsiyasini tanlash orqali
+====
+Ctrl + N yoki menyuda "New" opsiyasini tanlash orqali
+++++
+Qaysi menyuda 'Bold', 'Italic', 'Underline' opsiyalari mavjud?
+====
+Insert menyusining Illustrations guruhida
+====
+Review menyusining Proofing guruhida
+====
+# Home menyusining Font guruhida
+====
+View menyusining Zoom guruhida
+++++
+Ctrl + Z qanday vazifa bajaradi?
+====
+Oxirgi bekor qilingan amalni qaytarish (redo)
+====
+Hujjatni saqlash (save)
+====
+Barcha matnni belgilash (select all)
+====
+# Oxirgi amalni bekor qilish (undo)
+++++
+Qanday qilib hujjatni parol bilan himoyalash mumkin?
+====
+Home → Font → Set Password orqali
+====
+Insert → Header → Add Password orqali
+====
+# Word'da File → Protect Document → Encrypt with Password orqali
+====
+View → Macros → Lock Document orqali
+++++
+Excel dasturi asosan nima uchun ishlatiladi?
+====
+Matnli hujjatlarni formatlash va chop etish uchun
+====
+Slaydlar orqali taqdimot o'tkazish uchun
+====
+Elektron pochta xabarlarini yuborish uchun
+====
+# Jadval ko'rinishda ma'lumotni tahlil qilish va hisob-kitoblar uchun
+++++
+Excel fayllarining kengaytmasi nima?
+====
+.docx
+====
+.pptx
+====
+# .xlsx
+====
+.txt
+++++
+Excelda formulani kiritish qanday belgidan boshlanadi?
+====
+@ belgisi
+====
+# = belgisi
+====
+$ belgisi
+====
+% belgisi
+++++
+Qanday funksiyalar asosiy matematik hisob-kitoblar uchun ishlatiladi?
+====
+# Arifmetik amallar (+, -, /) hamda SUM, AVERAGE, MIN, MAX funksiyalari
+====
+Matnli funksiyalar: LEFT, RIGHT, CONCAT, LEN
+====
+Sana va vaqt funksiyalari: TODAY, NOW, DATE, YEAR
+====
+Mantiqiy funksiyalar: IF, AND, OR, NOT
+++++
+Excelda ustunlar qanday belgilanadi?
+====
+1, 2, 3 … formatda
+====
+I, II, III … formatda
+====
+R1, R2, R3 … formatda
+====
+# A, B, C … formatda
+++++
+Excelda jadvalni qanday saqlash mumkin?
+====
+Ctrl + P yoki Fayl → Chop etish menyusi orqali
+====
+Ctrl + F yoki Fayl → Qidirish menyusi orqali
+====
+Ctrl + O yoki Fayl → Ochish menyusi orqali
+====
+# Ctrl + S yoki Fayl → Saqlash menyusi orqali
+++++
+Excelda Autosum tugmasi nima uchun kerak?
+====
+# Excel'da tez yig'indi (SUM) funksiyasini ishlatish uchun
+====
+Katakdagi matnni avtomatik tarjima qilish uchun
+====
+Jadvalni avtomatik saqlab qo'yish uchun
+====
+Diagramma rangini avtomatik tanlash uchun
+++++
+Excelda katakdagi ma'lumotni nusxalash uchun qaysi tugmalar ishlatiladi?
+====
+Ctrl + X va Ctrl + Z
+====
+Ctrl + S va Ctrl + P
+====
+Ctrl + A va Ctrl + F
+====
+# Ctrl + C va Ctrl + V
+++++
+Excelda ma'lumotlarni filtrlash qayerda amalga oshiriladi?
+====
+"Page Layout" menyusidagi Margins opsiyasida
+====
+# "Data" menyusidagi Filter opsiyasida
+====
+"View" menyusidagi Zoom opsiyasida
+====
+"Review" menyusidagi Spelling opsiyasida
+++++
+Excelda ustun yoki qatorni yashirish qayerdan amalga oshiriladi?
+====
+Katak ichiga o'ng tugma bosib, "Delete" ni tanlash
+====
+# Ustun nomi yoki qator raqamiga o'ng tugma bosib, "Hide" ni tanlash
+====
+Ustun nomiga ikki marta chap tugma bosib, "Enter" tugmasini bosish
+====
+Ctrl + F tugmalarini bosib, ustun nomini yozish
+++++
+PowerPoint dasturining asosiy vazifasi nima?
+====
+Katta jadvallarda murakkab hisob-kitoblar qilish
+====
+# Slaydlar orqali kontentni taqdim etish va vizual tarzda ko'rsatish
+====
+Matnli hujjatlarni formatlash va chop etish
+====
+Ma'lumotlar bazasi jadvallarini yaratish
+++++
+PowerPoint fayllarining kengaytmasi nima?
+====
+.docx
+====
+.xlsx
+====
+.accdb
+====
+# .pptx
+++++
+Slaydga matn qanday qo'shiladi?
+====
+Design → Text Box yordamida
+====
+# Insert → Text Box yordamida
+====
+Transitions → Text Box yordamida
+====
+View → Text Box yordamida
+++++
+Qanday tugma yordamida taqdimotni ishga tushirish mumkin?
+====
+# F5 tugmasi
+====
+F1 tugmasi
+====
+F7 tugmasi
+====
+F12 tugmasi
+++++
+Qaysi menyuda slayd dizayni tanlanadi?
+====
+Transitions menyusi
+====
+# Design menyusi
+====
+Animations menyusi
+====
+Review menyusi
+++++
+PowerPointda rasmni slaydga qanday qo'shiladi?
+====
+# Insert → Picture menyusidan
+====
+Design → Picture menyusidan
+====
+Transitions → Picture menyusidan
+====
+Slide Show → Picture menyusidan
+++++
+Animatsiya nima uchun kerak?
+====
+Slaydlarni qog'ozga chop etish uchun
+====
+Taqdimot faylini parol bilan himoyalash uchun
+====
+Slayd matnidagi imlo xatolarini tuzatish uchun
+====
+# Slayddagi elementlarga harakat berib, kontentni jonlantirish uchun
+++++
+Internet nima?
+====
+Faqat bitta xonadagi kompyuterlarni bog'lovchi tarmoq
+====
+Veb-sahifalarni ko'rsatuvchi dastur
+====
+Kompyuterning markaziy protsessori
+====
+# Global kompyuter tarmog'i bo'lib, ma'lumot almashuv imkonini beradi
+++++
+Veb-brauzer vazifasi nima?
+====
+# Internet sahifalarini yuklash, ko'rsatish va foydalanuvchi bilan o'zaro ishlash imkonini beradi
+====
+Kompyuter qurilmalarini viruslardan tozalaydi
+====
+Matnli hujjatlarni yaratadi va chop etadi
+====
+Internet signalini simsiz tarqatadi
+++++
+Google Drive qanday xizmat turi?
+====
+Faqat apparat ta'minoti (Hardware) xizmati
+====
+Faqat operatsion tizim (OS) xizmati
+====
+# SaaS (Software as a Service) va IaaS (Infrastructure as a Service)
+====
+Faqat lokal tarmoq (LAN) xizmati
+++++
+YouTube qanday platforma?
+====
+Elektron pochta xabarlarini almashish xizmati
+====
+Onlayn hujjatlar uchun matn muharriri
+====
+# Videolarni tomosha qilish, yuklash, baham ko'rishga mo'ljallangan onlayn xizmat
+====
+Bulutli ombor va fayl saqlash xizmati
+++++
+Elektron pochta (email) nima uchun kerak?
+====
+Kompyuterni viruslardan himoya qilish uchun
+====
+Videolarni tahrirlash va montaj qilish uchun
+====
+Jadvallarda formulalar bilan hisoblash uchun
+====
+# Internet orqali yozma xabarlar, hujjat, fayllarni yuborish va qabul qilish uchun
+++++
+URL nima?
+====
+Kompyuterning ichki xotira hajmi
+====
+Veb-sahifa yaratuvchi dasturlash tili
+====
+Tarmoqqa ulangan qurilmaning ishlab chiqaruvchisi
+====
+# Internetdagi resurslarning yagona manzili
+++++
+Wi-Fi nima?
+====
+Simli optik tolali aloqa kabeli
+====
+Ma'lumotlarni saqlovchi bulutli xizmat
+====
+# Simsiz lokal tarmoq texnologiyasi
+====
+Elektron pochta protokoli
+++++
+EMIS DMED tizimiga kirishning qanday usullari mavjud?
+====
+Faqat shaxsiy kompyuterning IP-manzili orqali
+====
+Faqat ijtimoiy tarmoqdagi (Instagram) akkaunt orqali
+====
+# OneID (yagona identifikatsiya tizimi) orqali
+====
+Kirish uchun hech qanday identifikatsiya talab qilinmaydi
+++++
+DMED Pro ilovasi nima uchun kerak?
+====
+Faqat bemorlar (fuqarolar) uchun
+====
+Faqat dorixona xodimlari uchun
+====
+# Shifokorlar va o'rta tibbiyot xodimlari (hamshiralari) uchun
+====
+Faqat sug'urta kompaniyalari agentlari uchun
+++++
+DMED tizimida tilni o'zgartirish mumkinmi?
+====
+Yo'q, tizim faqat o'zbek tilida ishlaydi
+====
+# Ha, yuqori paneldagi til menyusi orqali (o'zbek/rus)
+====
+Yo'q, til faqat tizim administratori orqali o'zgartiriladi
+====
+Ha, lekin faqat tizimni qayta o'rnatish orqali
+++++
+Agar xodim bir vaqtning o'zida bir nechta muassasada ishlasa, hisoblarni (akkauntlarni) almashtirish imkoniyati mavjudmi?
+====
+Yo'q, har gal tizimdan chiqib, qayta kirish kerak
+====
+# Ha, profil menyusi orqali tizimdan chiqmasdan almashtiriladi
+====
+Yo'q, bitta xodim faqat bitta muassasada ishlay oladi
+====
+Ha, lekin buning uchun yangi OneID hisobi ochish kerak
+++++
+Tizimning yuqori panelida joylashgan maydonda qanday bemorlarni qidirish mumkin?
+====
+# Yagona bazadagi barcha bemorlarni (F.I.Sh., Med ID, JSHSHIR, Hujjat)
+====
+Faqat o'z muassasasiga biriktirilgan bemorlarni (faqat F.I.Sh. bo'yicha)
+====
+Faqat bugun qabulga yozilgan bemorlarni
+====
+Faqat shifokorning o'zi ko'rgan bemorlarni
+++++
+Amaliyotchi hamshiraga qanday rol berish lozim?
+====
+Katta hamshira (Старшая медсестра)
+====
+Laborant (Лаборант)
+====
+Registrator (Регистратор)
+====
+# Amaliyotchi hamshira (Практикующая медсестра)
+++++
+Patronaj hamshirasiga qanday rol berish lozim?
+====
+«Amaliyotchi hamshira» (Практикующая медсестра)
+====
+«Registrator» (Регистратор)
+====
+# «Patronaj hamshirasi» (Патронажная медсестра)
+====
+«Statistik» (Статистик)
+++++
+Patronaj rejasi tizimning qaysi bo'limida tuziladi?
+====
+Emlash — Reja
+====
+Statsionar — Qabul bo'limi
+====
+Kassa — Hisoblar
+====
+# Patronaj — Rejalashtirish
+++++
+Patronaj hamshirasi DMED Pro mobil ilovasi orqali o'z patronaj rejasiga bemorni qo'shishi mumkinmi?
+====
+Yo'q, rejani faqat veb-versiyada tuzish mumkin
+====
+# Ha, bemorni topib, patronaj maqsadini ko'rsatgan holda
+====
+Yo'q, mobil ilova faqat bemorlar uchun
+====
+Ha, lekin faqat direktor ruxsati bilan
+++++
+Bemorga o'tkazilgan skriningni qancha vaqt ichida o'zgartirish mumkin?
+====
+Saqlangandan so'ng 24 soat ichida
+====
+Saqlangandan so'ng 7 kun ichida
+====
+Saqlangandan so'ng 30 kun ichida
+====
+# Saqlangandan so'ng umuman o'zgartirib bo'lmaydi
+++++
+Poliklinikaning elektron navbatida "Qabulda" holati nimani anglatadi?
+====
+Bemor navbatga yozilgan, lekin hali kelmagan
+====
+Bemor ro'yxatdan o'tgan va kutish zalida o'tiribdi
+====
+# Bemor chaqirilgan va hozir shifokor ko'rigida
+====
+Bemor ko'rikdan o'tib, qabul yakunlangan
+++++
+Shifokor boshqa shifokorga yuborilgan ko'rikni ochishi va to'ldirishi mumkinmi?
+====
+Ha, istalgan shifokor boshqasiga yuborilgan ko'rikni to'ldirishi mumkin
+====
+# Yo'q, har bir shifokor faqat o'ziga (profili/lavozimiga) yo'naltirilgan ko'rikni to'ldiradi
+====
+Ha, lekin faqat direktor ruxsati bilan
+====
+Ha, faqat bir xil mutaxassislikdagi shifokorlar uchun
+++++
+Shifokor bemorning tibbiy kartasidan bir vaqtning o'zida bir nechta tahlil natijalarini qanday chop etishi mumkin?
+====
+Har bir tahlilni alohida ochib, faqat bittadan chop etish orqali
+====
+Faqat laboratoriya xodimi chop eta oladi
+====
+Faqat bemorning o'zi ilova orqali chop eta oladi
+====
+# Tahlillar bo'limida belgilab, umumiy "Chop etish" tugmasi orqali
+++++
+Murojaat epizodidan kasalxonaga yotqizish uchun yo'llanma yaratishda tashxis qanday qo'yiladi?
+====
+Tashxis yo'llanmada qo'lda, epizoddan mustaqil yoziladi
+====
+Tashxis talab qilinmaydi, yo'llanma tashxissiz ham yaratiladi
+====
+# Epizodda kamida bitta MKB-10 tashxis bo'lishi shart, u yo'llanmaga o'tadi
+====
+Tashxis faqat kasalxona qabul bo'limida qo'yiladi
+++++
+Shifokor bemorni tahlillarga yuborayotganda laboratoriya uchun izoh qoldirishi mumkinmi?
+====
+# Ha, tahlil tayinlash oynasida «Izoh» (Примечание) maydoni bor
+====
+Yo'q, laboratoriyaga izoh qoldirib bo'lmaydi
+====
+Ha, lekin faqat tahlil natijasi chiqqandan keyin
+====
+Yo'q, izoh faqat bemor tomonidan yoziladi
+++++
+Shifokor bevosita murojaat epizodidan imtiyozli yo'llanma rasmiylashtirishi mumkinmi?
+====
+Yo'q, imtiyozli yo'llanma faqat kassada rasmiylashtiriladi
+====
+# Ha, epizod ichidagi yo'llanma yaratish bo'limi orqali
+====
+Yo'q, faqat TTB xodimi rasmiylashtiradi
+====
+Ha, lekin faqat bemor ilovasi orqali
+++++
+Shifokor ambulator bemorni ko'rikdan o'tkazish vaqtida ishlatilgan sarf materiallari va dori-darmonlarni qayerdan hisobdan chiqarishi mumkin?
+====
+# Ko'rik ichidagi "Sarf materiallari / Dori-darmonlar" bo'limidan
+====
+Faqat kassa bo'limidagi hisobotlardan
+====
+Faqat bemorning shaxsiy profili sozlamalaridan
+====
+Faqat statistika (SSV hisobotlari) bo'limidan
+++++
+Bemorning tibbiy kartasida "Bemorlarni yo'naltirish marshruti" bo'limida qanday ma'lumotlar saqlanadi?
+====
+# Bemorning barcha yo'llanmalari, ularning holati va sanasi
+====
+Bemorning to'lov va kassa cheklari tarixi
+====
+Bemorning vaksinatsiya jadvali va emlash sanalari
+====
+Bemorning ish joyi va oilaviy ahvoli ma'lumotlari
+++++
+Shifokor ko'rik paytida bir vaqtning o'zida bir nechta ambulator operatsiyalarni qo'shishi mumkinmi?
+====
+Yo'q, ko'rikda faqat bitta operatsiya qo'shiladi
+====
+# Ha, ketma-ket tanlab qo'shish mumkin
+====
+Yo'q, har bir operatsiya uchun alohida ko'rik ochish kerak
+====
+Ha, lekin ko'pi bilan ikkitasini
+++++
+Shifokor ko'rik sarlavhasini o'chirmoqchi bo'lganida "errors.header_templates.cannot_delete_private_template" xatoligi yuz berdi. Buning sababi nima bo'lishi mumkin?
+====
+Internet aloqasi to'liq uzilgan
+====
+Bemorning kartasi bloklangan
+====
+# Boshqa xodimning shaxsiy yoki umumiy shablonini o'chirishga urinish
+====
+Shifokorning OneID hisobi muddati tugagan
+++++
+Agar bemorning tibbiy kartasida shaxsini tasdiqlovchi hujjat bo'lmasa, nima qilish lozim?
+====
+# Profilni tahrirlab hujjatni kiritish va JSHSHIR orqali sinxronlash
+====
+Bemorni qabul qilmaslik va uyga qaytarish
+====
+Yangi bemor kartasini boshqa F.I.Sh. bilan ochish
+====
+Hujjatsiz davom etish, hech narsa qilish shart emas
+++++
+Agar bemor pasportini almashtirgan bo'lsa va tizimda eski ma'lumotlar ko'rinsa, nima qilish kerak. Masalan, bemor turmushga chiqib, familiyasini o'zgartirganda?
+====
+Bemorning yangi kartasini ochib, eskisini saqlab qo'yish
+====
+# Yangi pasport seriya/raqamini kiritib, JSHSHIR bo'yicha sinxronlash
+====
+Eski ma'lumotlarni o'chirib, yangi bemor sifatida qayta ro'yxatdan o'tkazish
+====
+Familiyani qo'lda tahrirlab, hujjatni yangilamaslik
+++++
+Tizimda bemorni hududga biriktirish bo'yicha qanday cheklov mavjud?
+====
+# Bir vaqtda faqat bitta poliklinikaga; tez-tez o'zgartirish cheklangan
+====
+Bir vaqtda istalgancha poliklinikaga biriktirish mumkin
+====
+Faqat ikkita poliklinikaga, cheklovsiz o'zgartirish mumkin
+====
+Biriktirishni umuman o'zgartirib bo'lmaydi
+++++
+Tizimda bemorning qon guruhi va rezus-omilini ko'rsatish mumkinmi?
+====
+# Ha, profilning umumiy tibbiy ma'lumotlar bo'limida
+====
+Yo'q, bunday maydon tizimda mavjud emas
+====
+Ha, lekin faqat laborant kiritadi
+====
+Ha, faqat kassa bo'limida
+++++
+Tizimda bemorni homiladorlik bo'yicha hisobga olish kimlar uchun mavjud?
+====
+# Ayol bemorlar uchun, akusher-ginekolog va vakolatli oilaviy shifokorlarda
+====
+Barcha bemorlar uchun, barcha mutaxassis shifokorlarda
+====
+Faqat statsionar shifokorlari uchun
+====
+Faqat 18 yoshdan kichik qizlar uchun, pediatrlarda
+++++
+Bemorni homiladorlik bo'yicha hisobga qo'yishda qaysi shifokorlar (mutaxassisligi bo'yicha) uchun "TTS" maydonini tahrirlab bo'lmaydi? (TTS — taxminiy tug'ruq sanasi)
+====
+Akusher-ginekolog va oilaviy shifokor
+====
+Faqat direktor va bosh shifokor
+====
+# Akusher-ginekologdan boshqa tor mutaxassislar
+====
+Faqat hamshira va laborant
+++++
+Homiladorlik hisobini kim o'chirishi mumkin?
+====
+Istalgan shifokor yoki hamshira
+====
+Faqat bemorning o'zi ilova orqali
+====
+# Uni yaratgan shifokor yoki muassasa ma'muri/direktori
+====
+Faqat kassir va ombor mudiri
+++++
+Homiladorlik davrida "Homiladorlik va tug'ish" sababli mehnatga layoqatsizlik varaqasi rasmiylashtirilgan bo'lsa, nima bo'ladi?
+====
+Homiladorlik hisobi avtomatik o'chib ketadi
+====
+# Homiladorlik hisobini o'chirish/bekor qilish bloklanadi
+====
+Varaqa avtomatik bekor qilinadi
+====
+Hech qanday o'zgarish bo'lmaydi, hisobni erkin o'chirish mumkin
+++++
+Agar bemor xatolik tufayli noto'g'ri tashxis bilan D-hisobga olingan bo'lsa, nima qilish kerak?
+====
+Hisobni o'zgartirmay, shunday qoldirish
+====
+Bemorning kartasini butunlay o'chirib yuborish
+====
+# Sababini ko'rsatib hisobdan chiqarish va to'g'ri tashxis bilan qayta olish
+====
+Tashxisni faqat qog'ozda tuzatib qo'yish
+++++
+Qaysi holatda bemorning tibbiy kartasida "Oilaviy poliklinikaga biriktirish shartnomasi" hujjati paydo bo'ladi?
+====
+# Ilova, My.gov.uz yoki poliklinika orqali rasman biriktirilganda
+====
+Bemor birinchi marta ko'rikka kelganda avtomatik
+====
+Bemor tahlil topshirganda
+====
+Bemor dori retsepti olganda
+++++
+Shifokorga sun'iy intellekt yordamchisi qanday ulanadi?
+====
+# Muassasa ma'muri yoki DMED texnik yordami hisobda yoqadi
+====
+Shifokor o'zi sozlamalarda xohlagan vaqtda yoqadi
+====
+Bemor ilova orqali yoqadi
+====
+Barcha xodimlarda avtomatik doim yoqilgan bo'ladi
+++++
+Xodimga sun'iy intellekt yordamchisi ulanganini qanday bilish mumkin?
+====
+Bemorga SMS xabar keladi
+====
+Asosiy sahifaning rangi o'zgaradi
+====
+# Ko'rik oynasida AI belgisi / ovozli yozish tugmasi paydo bo'ladi
+====
+Tizim shifokordan alohida parol so'raydi
+++++
+Sun'iy intellekt yordamchisi qayerda mavjud?
+====
+Faqat kassa bo'limida
+====
+Faqat ombor hisobotlarida
+====
+Faqat statistika va SSV hisobotlarida
+====
+# Ambulator ko'rik oynasida va DMED mobil ekotizimida
+++++
+Sun'iy intellekt yordamchisidan foydalanish qanday foyda keltiradi?
+====
+Bemorning to'lovini avtomatik qabul qiladi
+====
+# Suhbatni tahlil qilib kartani to'ldiradi, top-3 tashxis va davo taklif qiladi
+====
+Dorilarni omborga o'zi buyurtma qiladi
+====
+Shifokor o'rniga ko'rikni mustaqil imzolab tasdiqlaydi
+++++
+Shifokor sun'iy intellekt yordamchisi kiritgan ma'lumotlarni tahrirlay oladimi?
+====
+# Ha, ko'rikni tasdiqlashdan oldin hammasini tahrirlay oladi
+====
+Yo'q, AI kiritgan ma'lumotni o'zgartirib bo'lmaydi
+====
+Faqat tashxisni tahrirlay oladi, qolganini o'zgartirib bo'lmaydi
+====
+Faqat direktor tahrirlay oladi
+++++
+DMED YaTATda elektron retseptlarning qanday turlarini yozib berish mumkin?
+====
+Faqat oddiy qog'oz retsept
+====
+Faqat narkotik dorilar retsepti
+====
+Faqat reimbursatsiya retsepti, oddiy retsept yozib bo'lmaydi
+====
+# Oddiy elektron retsept va reimbursatsiya retsepti
+++++
+Shifokor DMED Pro mobil ilovasi orqali retsept yozib berishi mumkinmi?
+====
+Yo'q, retsept faqat veb-versiyada yoziladi
+====
+# Ha, lekin imzolash faqat veb-versiyada
+====
+Yo'q, mobil ilova faqat bemorlar uchun
+====
+Ha, imzolash ham mobil ilovada, tasdiqlash kodisiz amalga oshadi
+++++
+Oddiy retseptning maksimal amal qilish muddati qancha?
+====
+3 kun (davolash kursiga qarab 7 kungacha)
+====
+10 kun (davolash kursiga qarab 20 kungacha)
+====
+1 yil (davolash kursidan qat'i nazar)
+====
+# 30 kun (davolash kursiga qarab 90 kungacha)
+++++
+Shifokor o'z bemorlariga yozib bergan barcha retseptlar ro'yxatini qayerda ko'rishi mumkin?
+====
+# «Retseptlar» bo'limida va bemor kartasidagi retseptlar yorlig'ida
+====
+Faqat kassa hisobotlari bo'limida
+====
+Faqat ombor harakatlari jurnalida
+====
+Faqat SSV hisobotlari bo'limida
+++++
+Elektron retsept qanday tamoyil asosida yoziladi?
+====
+# Xalqaro patentlanmagan nom (XPN) tamoyili
+====
+Dori ishlab chiqaruvchisining savdo nomi (brend) tamoyili
+====
+Dorixonadagi narx bo'yicha tamoyil
+====
+Dorining rangi va shakli bo'yicha tamoyil
+++++
+Tizimda reimbursatsiya retseptini yozish uchun quyidagi shartlardan qaysi biri majburiy hisoblanadi?
+====
+Bemor to'lovni oldindan to'liq amalga oshirgan bo'lishi
+====
+Retseptni faqat statsionar shifokori yozishi
+====
+# Dasturdagi tashxis bilan D-nazorat, biriktirilganlik, oilaviy shifokor yozishi
+====
+Bemorning yoshi 60 dan oshgan bo'lishi
+++++
+Reimbursatsion retsept taqrizchi tomonidan tasdiqlangan paytdan boshlab uning amal qilish muddati qancha?
+====
+3 kun
+====
+10 kun
+====
+# 30 kun
+====
+90 kun
+++++
+Tizimda shifokor tomonidan retseptni imzolash qanday amalga oshiriladi?
+====
+Faqat qog'ozga qo'lda imzo chekib, skanerlash orqali
+====
+Faqat bemorning imzosi orqali
+====
+# ERI yoki tizimdagi tasdiqlash (OneID / PIN / SMS-kod) orqali
+====
+Imzolash talab qilinmaydi, retsept avtomatik kuchga kiradi
+++++
+DMED MIS tizimida farmatsevt amal qilish muddati tugagan retsept bo'yicha preparatni berishi mumkinmi?
+====
+Ha, farmatsevt istagan vaqtda bera oladi
+====
+Ha, lekin faqat dorixona mudiri ruxsati bilan
+====
+Ha, muddatdan 1 yil o'tgunga qadar
+====
+# Yo'q, tizim retsept berishni avtomatik bloklaydi va xabar beradi
+++++
+Agar bemor ilgari xuddi shu retsept bo'yicha dorilarning bir qismini boshqa dorixonadan olgan bo'lsa, DMED tizimidagi farmatsevt dori vositasini retsept bo'yicha berishi mumkinmi?
+====
+Yo'q, retsept to'liq bekor qilinadi
+====
+Yo'q, qolgan dorilarni faqat shifokor qayta yozib beradi
+====
+Ha, lekin barcha dorilarni qaytadan to'liq berish mumkin
+====
+# Ha, muddat ichida olinmagan qolgan dorilarni berish mumkin
+++++
+Qaysi yoshdagi bemorlar uchun qabulga yozilishda "Vaksinatsiya" va "Vaksinatsiyadan keyingi asoratlar (VKA)" murojaat sabablari ko'rsatiladi?
+====
+Faqat 60 yoshdan oshgan keksalar
+====
+# Milliy emlash taqvimidagi emlash yoshidagilar (asosan 0–18 yosh)
+====
+Faqat homilador ayollar
+====
+Faqat 18–35 yoshdagi erkaklar
+++++
+Muassasada yangi emlash moduli qanday ulanadi?
+====
+Shifokor o'zi sozlamalardan yoqadi
+====
+# Rahbariyat murojaatiga ko'ra DMED texnik yordami yoqadi, rollar beriladi
+====
+Modul barcha muassasalarda sozlamasiz avtomatik ishlaydi
+====
+Bemor ilovasi orqali yoqiladi
+++++
+"Emlash" bo'limining qaysi yorlig'ida (vkladkasida) yoshi bo'yicha rejali emlash muddati kelgan biriktirilgan bemorlar ko'rsatiladi?
+====
+«Rejadan tashqari»
+====
+# «Reja»
+====
+«Rad etilganlar»
+====
+«Tarix»
+++++
+Vaksina qilinganligini kim qayd etishi mumkin?
+====
+Faqat laborant
+====
+# Shifokor ko'rigi va ruxsatidan so'ng emlash hamshirasi
+====
+Faqat bemorning o'zi ilova orqali
+====
+Faqat ombor mudiri
+++++
+Rejadan tashqari emlashlar (ko'rsatmalar bo'yicha) hozircha tizimning qaysi bo'limida rasmiylashtirilmoqda?
+====
+Faqat kassa bo'limida
+====
+Faqat ombor bo'limida
+====
+Faqat SSV hisobotlari bo'limida
+====
+# Murojaat epizodi yoki «Emlash» bo'limining rejadan tashqari qismida
+++++
+063-sonli shaklning chop etiladigan nusxasi qayerda shakllantiriladi?
+====
+Faqat kassa hisobotlari bo'limida
+====
+Faqat ombor talabnomalari bo'limida
+====
+Faqat KPI moduli bo'limida
+====
+# Bemor kartasidagi «Emlash» (yoki «Hujjatlar») bo'limida
+++++
+Qaysi roldagi foydalanuvchi vaksinalarning omborga kirimini rasmiylashtirishi mumkin?
+====
+«Emlash hamshirasi»
+====
+«Registrator»
+====
+«Laborant»
+====
+# «Ombor mudiri» (ombor xodimi)
+++++
+Preparatni muassasa omboridan hisobdan chiqarmasdan emlash mumkinmi?
+====
+Ha, hisobdan chiqarish ixtiyoriy
+====
+# Yo'q, vaksina ombordan hisobdan chiqarilishi shart
+====
+Ha, faqat rejadan tashqari emlashda
+====
+Ha, agar bemor ilovada tasdiqlasa
+++++
+Rejadan chiqarish rasmiylashtirilgandan so'ng emlash amallarini bajarish mumkinmi?
+====
+# Yo'q, rad etish/cheklov bekor qilinmaguncha mumkin emas
+====
+Ha, istalgan vaqtda mumkin
+====
+Ha, faqat shifokor ruxsatisiz ham mumkin
+====
+Ha, lekin faqat ish vaqtidan keyin
+++++
+Emlash hamshirasi ilgari qilingan emlash haqidagi tarixiy ma'lumotlarni shifokor ko'rsatmasisiz kiritishi mumkinmi?
+====
+Yo'q, faqat shifokor ko'rsatmasi bilan
+====
+Yo'q, tarixiy ma'lumotni kiritib bo'lmaydi
+====
+Ha, faqat direktor ruxsati bilan
+====
+# Ha, kirita oladi
+++++
+KPI modulidagi ma'lumotlar qanday davriylikda yangilanib turadi?
+====
+# Har kuni soat 00:00 dan 01:00 gacha
+====
+Har soatda
+====
+Har hafta yakshanba kuni
+====
+Faqat oyning birinchi kuni
+++++
+KPI to'g'ri hisoblanishi uchun tibbiy guruh tarkibi qanday bo'lishi kerak?
+====
+Faqat oilaviy shifokor biriktirilgan
+====
+Faqat shifokor va laborant biriktirilgan
+====
+Faqat direktor va statistik biriktirilgan
+====
+# Oilaviy shifokor, amaliyotchi hamshira, patronaj hamshirasi va doya biriktirilgan
+++++
+Tizim homilador ayolning o'z vaqtida hisobga qo'yilganligini qanday aniqlaydi?
+====
+20 haftadan keyin O00–O99 tashxis bilan hisobga olingan sanani tahlil qilib
+====
+# 12 haftagacha O00–O99 tashxis bilan hisobga olingan sanani tahlil qilib
+====
+Bemorning o'zi ilovada belgilagan sanani tahlil qilib
+====
+Tug'ruq amalga oshgan sanani tahlil qilib
+++++
+Tor doiradagi mutaxassisda KPI moduliga kirish xatosi nimani anglatadi?
+====
+# Uning roli uchun KPI nazarda tutilmagan yoki kirish huquqi yo'q
+====
+Internet aloqasi to'liq uzilgan
+====
+Xodimning ish haqi to'lanmagan
+====
+Xodim bemorlarni qabul qilmagan
+++++
+Akusher-ginekolog o'tkazgan bachadon bo'yni saratoni skriningi qachon KPI hisobiga olinadi?
+====
+Bemorga yo'llanma yozilgan zahoti
+====
+Bemor navbatga yozilgan zahoti
+====
+# OPVga PZR-test natijasi kiritilib, «O'tilgan» holatiga o'tkazilgandan so'ng
+====
+Skrining uchun ko'rik ochilgan zahoti
+++++
+Direktorning qaysi KPI ko'rsatkichi uning tizimdagi bevosita harakatlarini talab qiladi?
+====
+Bolalarni emlash qamrovi
+====
+# Tibbiyot xodimlarining vakant lavozimlari ulushi
+====
+Homilador ayollarni o'z vaqtida hisobga olish
+====
+Surunkali kasalliklarni erta aniqlash
+++++
+Muassasada KPI moduli qanday ulanadi?
+====
+# Rahbariyat murojaatiga ko'ra DMED texnik yordami yoqadi, brigadalar sozlanadi
+====
+Har bir shifokor o'zi yoqadi
+====
+Bemorlar ilova orqali yoqadi
+====
+Avtomatik yoqilgan, hech qanday sozlash talab qilinmaydi
+++++
+Pediatr shifokor tomonidan "Bolalar orasida surunkali kasalliklarni erta aniqlash" ko'rsatkichida hisobga olinishi uchun qanday shart bajarilishi kerak?
+====
+Faqat ko'rikni yakunlab, bemorga retsept yozishi
+====
+Faqat bemorni boshqa shifokorga yo'llashi
+====
+Tashxis qo'ymasdan, faqat bemorni emlashi
+====
+# Surunkali kasallik tashxisini (MKB-10) qo'yib, D-nazoratga olishi
+++++
+"Elektron tizimda biriktirilgan aholini to'liq yuritish" ko'rsatkichiga kiritilishi uchun akusher-ginekolog ko'rikda nimalarni albatta to'ldirishi kerak?
+====
+Faqat bemorning F.I.Sh. va telefon raqamini
+====
+Faqat retsept yozib berishni
+====
+# Fertillik so'rovnomasi, antropometriya, MKB-10 tashxis, bayonnoma va hisoblar
+====
+Faqat kassa to'lovini qabul qilishni
+++++
+UTT yoki rentgenolog shifokorining "Yo'llanma asosida o'tkazilgan tekshiruvlar" ko'rsatkichida qaysi qabullar hisobga olinmaydi?
+====
+Yo'llanma asosida o'tkazilgan va natijasi tasdiqlangan tekshiruvlar
+====
+# Yo'llanmasiz va yakunlanmagan (natijasi tasdiqlanmagan) tekshiruvlar
+====
+Natijasi shifokor tomonidan imzolangan, yo'llanmali UTT tekshiruvlari
+====
+Yo'llanma bilan kelib, yakunlangan rentgen tekshiruvlari
+++++
+Fizioterapiya tayinlashda muolajalar ro'yxatida xizmat ko'rinishi uchun nima qilish kerak?
+====
+Turini «Tahlil», kategoriyasini «Laboratoriya» qilib faollashtirish
+====
+Turini «Konsultatsiya», kategoriyasini «Operatsiya» qilib faollashtirish
+====
+# Turini «Muolaja», kategoriyasini «Fizioterapiya» qilib faollashtirish
+====
+Xizmatni arxivlab qo'yish
+++++
+Xizmatni sozlashda uning identifikatori nima uchun o'rnatiladi?
+====
+Xizmat narxini avtomatik oshirish uchun
+====
+Xizmatni bemorlar ilovasidan yashirish uchun
+====
+# Xizmatni modul va klassifikatorlar bilan bog'lab, kerakli bo'limda ko'rsatish uchun
+====
+Xizmat nomini boshqa tilga tarjima qilish uchun
+++++
+Davolash kursida tayinlash imkoni bo'lishi uchun xizmatning qaysi turini ko'rsatish kerak?
+====
+# «Muolaja» (Процедура)
+====
+«Tahlil» (Анализ)
+====
+«Konsultatsiya» (Консультация)
+====
+«Operatsiya» (Операция)
+++++
+Kassir hisob bo'yicha to'lovni qaysi amalni bajarmasdan qabul qila olmaydi?
+====
+# Kassa smenasini ochmasdan
+====
+Bemor ilovasiga kirmasdan
+====
+Shifokor ko'rigini tasdiqlamasdan
+====
+Ombor talabnomasini yubormasdan
+++++
+Xizmatni arxivlash va faolsizlantirish o'rtasidagi farq nimada?
+====
+# Faolsizlantirilgani qayta faollashadi, arxivlangani qayta ishlatilmaydi
+====
+Arxivlangani qayta faollashadi, faolsizlantirilgani qayta ishlatilmaydi
+====
+Ikkalasi bir xil, hech qanday farq yo'q
+====
+Ikkalasi ham xizmatni tizimdan butunlay o'chirib yuboradi
+++++
+Hisob bo'yicha mablag'larni qaytarishni rasmiylashtirish tizimda kimlarga taqdim etiladi?
+====
+Faqat laborant va hamshiraga
+====
+Barcha xodimlarga, huquqlardan qat'i nazar
+====
+# Kassir, buxgalter yoki huquq berilgan ma'mur/direktorga
+====
+Faqat bemorning o'ziga ilova orqali
+++++
+To'langan hisobda xizmat narxi arzonroqqa o'zgarganda qayta hisob-kitob qanday amalga oshiriladi?
+====
+Hisob o'zgarmaydi, eski narx saqlanadi
+====
+# Avvalgi hisob qaytarilib, yangi narxda qayta hisoblanadi, farq qaytariladi
+====
+Hisob o'chirilib, bemor qayta to'laydi
+====
+Farq bemorga qaytarilmaydi, kassada qoladi
+++++
+Tizimda kassa hisobotini qancha davr uchun yuklab olish mumkin?
+====
+Faqat bitta kunlik hisobot
+====
+Faqat butun yil uchun
+====
+# Tanlangan sana oralig'i (kunlik, oylik yoki ruxsat etilgan maksimal davr)
+====
+Faqat joriy smena uchun
+++++
+Pul mablag'lari qaysi prinsip bo'yicha qaytariladi?
+====
+Faqat naqd pulda
+====
+Faqat plastik kartaga
+====
+Kassir xohlagan usulda
+====
+# To'lov qaysi usulda qabul qilingan bo'lsa, xuddi shu usulda
+++++
+Kim va qanday holatda hisobdagi xizmat yoki shifokorni o'zgartirishi mumkin?
+====
+Faqat direktor, hisob to'langanidan keyin
+====
+# Kassaga kirish huquqi bor har qanday xodim, faqat hisob to'languniga qadar
+====
+Faqat shifokor, istalgan vaqtda
+====
+Faqat bemor, ilova orqali hisob to'langandan keyin
+++++
+Shifokor bevosita murojaat epizodidan imtiyozli yo'llanma rasmiylashtirishi mumkinmi?
+====
+Yo'q, mumkin emas
+====
+Faqat direktor rasmiylashtira oladi
+====
+# Ha, mumkin
+====
+Faqat bemorning o'zi ilova orqali rasmiylashtiradi
+++++
+Imtiyozli yo'llanma bo'yicha davolanishni rad etishni kimlar rasmiylashtirish imkoniyatiga ega?
+====
+Faqat kassir
+====
+Faqat ombor mudiri
+====
+Faqat sug'urta kompaniyasi vakili
+====
+# Bemor (ilova orqali), yo'llanma bergan shifokor yoki qabul qiluvchi shifoxona
+++++
+Bemor DMED ilovasi orqali gospitalizatsiya uchun klinikani mustaqil ravishda tanlay olishi uchun qanday shart bajarilishi kerak?
+====
+Yo'llanma «Bekor qilingan» holatida bo'lishi kerak
+====
+Bemor to'lovni oldindan to'liq amalga oshirgan bo'lishi kerak
+====
+Bemorning yoshi 60 dan oshgan bo'lishi kerak
+====
+# Yo'llanma «Klinika tanlash kutilmoqda» holatida, bemor OneID/MyID bilan tasdiqlangan
+++++
+Imtiyozli yo'llanma oilaviy poliklinikada rasmiylashtirilgandan so'ng, oilaviy shifokor tomonidan darhol qayerga yuboriladi?
+====
+Darhol kassaga to'lov uchun
+====
+To'g'ridan-to'g'ri omborga hisobdan chiqarish uchun
+====
+Bemorning shaxsiy ilovasiga, hech qanday tasdiqsiz
+====
+# Direktor (bosh shifokor) yoki TTB / hududiy komissiya tasdig'iga
+++++
+3465-buyruq bo'yicha (311-qaror doirasida) yo'llanmani rasmiylashtirishda qanday cheklov amal qiladi?
+====
+Cheklov yo'q, istalgancha faol yo'llanma berish mumkin
+====
+Faqat to'lov qilingan holda berish mumkin
+====
+Faqat 18 yoshdan kichik bemorlar uchun berish mumkin
+====
+# Imtiyoz tasdiqlangan, kvota doirasida va bir vaqtda faqat bitta faol yo'llanma
+++++
+Agar bemorning imtiyozi ilgari ro'yxatdan o'tkazilmagan bo'lsa, imtiyozli moliyalashtirish turini tanlashdan oldin shifokor tizimda qanday amalni bajarishi shart?
+====
+Yo'llanmani imtiyozsiz turi bilan saqlashi
+====
+Bemorni boshqa shifokorga yuborishi
+====
+# Profildagi «Imtiyozlar» bo'limida toifani qo'shib, tasdiqlashi
+====
+Bemorning to'lovini kassada qabul qilishi
+++++
+Agar yo'llanmani yaratishda noto'g'ri moliyalashtirish turi tanlansa va shifokor yo'llanmani saqlab qolgan bo'lsa, shifokorning harakat tartibi qanday bo'ladi?
+====
+Saqlangan yo'llanmada turni to'g'ridan-to'g'ri tahrirlaydi
+====
+Hech narsa qilmaydi, xato shunday qoladi
+====
+# Yo'llanmani bekor qilib, to'g'ri tur bilan yangisini yaratadi
+====
+Bemorning kartasini o'chirib, qaytadan ochadi
+++++
+Bemor (yoki uning ishonchli vakili) tizimda tibbiyot muassasasini tanlaganidan so'ng, uni shifoxonaga yotqizishning aniq sanasi va imkoniyati nimaga bog'liq?
+====
+Faqat bemorning o'zi xohlagan kunga
+====
+Faqat oilaviy shifokorning xohishiga
+====
+Faqat bemorning yoshiga
+====
+# Bo'sh yotoq o'rinlari, navbat va shifoxonaning qabul tasdig'iga
+++++
+Imtiyozli yo'llanmani muvaffaqiyatli rasmiylashtirish uchun bemorning DMED profilida u haqidagi qanday ma'lumotlar ko'rsatilishi va yangilanishi shart?
+====
+Faqat bemorning ismi va familiyasi
+====
+# JSHSHIR, hujjat, manzil, telefon va imtiyozli toifa
+====
+Faqat qon guruhi va rezus-omil
+====
+Faqat ish joyi va lavozimi
+++++
+Viloyat/respublika komissiyasiga kiruvchi shifokorga qanday lavozim tayinlanishi kerak?
+====
+# Komissiya a'zosi / Viloyat (Respublika) komissiyasi shifokori
+====
+Registrator
+====
+Kassir
+====
+Ombor mudiri
+++++
+Bemorda amaldagi (tugallanmagan) gospitalizatsiya mavjud bo'lsa, uni statsionarga rasmiylashtirish mumkinmi?
+====
+Ha, istalgancha faol gospitalizatsiya bo'lishi mumkin
+====
+# Yo'q, avval amaldagi gospitalizatsiya yopilishi kerak
+====
+Ha, lekin faqat boshqa bo'limga
+====
+Ha, faqat direktor ruxsatisiz ham mumkin
+++++
+Barcha ma'lumotlar to'ldirilgan bo'lsa-da, bemorni boshqa bo'limga o'tkazishda xatolik yuz berdi. Bunday holatda nimani tekshirish kerak?
+====
+Bemorning to'lov cheklarini va kassa smenasini
+====
+Bemorning qon guruhi va rezus-omilini
+====
+# O'tkazish vaqti yakunlanish vaqtidan oshmaganini, bo'sh palata va shifokorni
+====
+Bemorning ish joyi va lavozimini
+++++
+Shifoxonaga yotqizish (gospitalizatsiya) yakunlangandan so'ng bajarilgan ishlar dalolatnomasini (aktini) tahrirlash imkoniyati mavjudmi?
+====
+Ha, istalgan vaqtda tahrirlash mumkin
+====
+# Yo'q, mumkin emas
+====
+Ha, faqat 24 soat ichida
+====
+Ha, faqat direktor tahrirlay oladi
+++++
+Bemorni statsionarga rasmiylashtirishda qaysi holatda "Amalni bajarib bo'lmaydi. O'rin-fondi xizmatini sozlash lozim" degan xatolik yuzaga kelishi mumkin va u paydo bo'lmasligi uchun nimani sozlash kerak?
+====
+Bemorning JSHSHIR raqamini qayta kiritish kerak
+====
+Shifokorning OneID hisobini yangilash kerak
+====
+Ombor mudiriga yangi rol berish kerak
+====
+# Bo'lim/palata uchun o'rin-fondi xizmati yo'q, uni yaratib narx kiritish kerak
+++++
+Bemorning kasallik tarixida homiladorlik hujjatlari aks etishi uchun nima qilish kerak?
+====
+Bemor ilovada homiladorlikni o'zi belgilagan bo'lishi
+====
+Bemor 18 yoshdan oshgan bo'lishi
+====
+Bemorga imtiyozli yo'llanma berilgan bo'lishi
+====
+# Poliklinikada homiladorlik hisobi ochilgan va O00-O99 bilan qabul qilingan bo'lishi
+++++
+Statsionar sharoitidagi konsilium hujjatini qancha vaqt davomida tahrirlash mumkin?
+====
+Faqat yaratilgan zahoti, keyin umuman tahrirlab bo'lmaydi
+====
+Cheklovsiz, hujjat yaratilgandan keyin istalgan vaqtda
+====
+Faqat 7 kun ichida, direktor ruxsatisiz
+====
+# Tasdiqlangunga qadar yoki odatda 24 soat ichida, yopilguncha
+++++
+Chiqaruv epikrizi rasmiylashtirilgandan so'ng, yotoq o'rni avtomatik ravishda bo'shatiladimi?
+====
+Yo'q, yotoq qo'lda bo'shatiladi
+====
+Yo'q, faqat ombor mudiri bo'shatadi
+====
+Yo'q, yotoq 24 soatdan keyin bo'shatiladi
+====
+# Ha, gospitalizatsiya yakunlangach avtomatik bo'shatiladi
+++++
+Shifoxona shifokorlari "Sozlamalar" bo'limi orqali o'zlariga ko'rik shablonlarini yaratishlari shartmi?
+====
+Shart, shablonsiz ko'rik ochib bo'lmaydi
+====
+Shart, faqat direktor ruxsati bilan yaratiladi
+====
+# Shart emas ixtiyoriy, tezroq ishlash uchun yaratish mumkin
+====
+Shart emas, lekin shablon yaratish umuman mumkin emas
+++++
+Chiqaruv epikrizida statsionar davolanish yakunlangan sanani ko'rsatish bo'yicha qanday qoida amal qiladi?
+====
+Istalgan sana bo'lishi mumkin, hech qanday cheklovsiz
+====
+Faqat kelajakdagi sana bo'lishi kerak
+====
+# Yotqizilgan sanadan oldin va kelajakdagi sana bo'lmasligi kerak
+====
+Yotqizilgan sanadan kamida 10 kun keyingi sana bo'lishi kerak
+++++
+Kasallik tarixiga chiqaruv epikrizi allaqachon kiritilgan bo'lsa, qaysi epikrizni yaratib bo'lmaydi?
+====
+Faqat bosqichli epikrizni
+====
+Faqat o'tkazish epikrizini
+====
+# Boshqa epikrizlarni: bosqichli, o'tkazish, takroriy chiqaruv
+====
+Barchasini yaratish mumkin, hech qanday cheklov yo'q
+++++
+Dori vositasi qachon bajarilgan ishlar dalolatnomasida avtomatik ravishda paydo bo'ladi?
+====
+Faqat butun kurs to'liq yakunlangandan keyin
+====
+Dori tayinlangan zahoti avtomatik
+====
+Faqat ombor mudiri qo'lda kiritgandan keyin
+====
+# Kursda belgilangan muddat tugagach, hatto kurs hali yakunlanmagan bo'lsa ham
+++++
+Tekshiruvlar rejasidagi tahlillar va maslahatlarni bajarilgan ishlar dalolatnomasiga avtomatik ravishda kiritish uchun qanday shart zarur?
+====
+Faqat shifokor tomonidan tayinlangan bo'lishi
+====
+Faqat bemor to'lovni amalga oshirgan bo'lishi
+====
+Faqat yo'llanma yaratilgan bo'lishi
+====
+# Amalda bajarilib, natijasi Tayyor holatiga o'tgan bo'lishi
+++++
+Agar qabul bo'limi xodimi rasmiylashtirish paytida bemor qaysi bo'lim va palataga yotqizilishini bilmasa, nima qilish kerak?
+====
+# Bo'lim majburiy ko'rsatiladi, palata esa rasmiylashtirilgach ko'rsatilishi mumkin
+====
+Bo'lim ham, palata ham majburiy ko'rsatilishi shart
+====
+Na bo'lim, na palata ko'rsatilmaydi
+====
+Palata majburiy, bo'lim keyin ko'rsatiladi
+++++
+Statsionarga rasmiylashtirilgan bemorga tor mutaxassis maslahati yoki instrumental tekshiruv (masalan, UTT) tayinlash qanday amalga oshiriladi?
+====
+Faqat kassa orqali
+====
+Faqat bemor ilovasi orqali
+====
+Faqat ombor talabnomasi orqali
+====
+# Tekshiruvlar rejasi orqali
+++++
+Shaxsi noma'lum bo'lgan bemorni shifoxonaga qanday rasmiylashtirish mumkin?
+====
+# Noma'lum bemor funksiyasi orqali taxminiy yosh, jins va belgilar bilan
+====
+Rasmiylashtirish mumkin emas, faqat hujjat bilan mumkin
+====
+Boshqa shaxs nomidan, uning JSHSHIR raqami bilan
+====
+Faqat sud qarori bilan
+++++
+Muassasada ombor mudirining qo'shimcha hisobi yaratildi, biroq xodim ombor bilan ishlay olmayapti. Birinchi navbatda nimalarni tekshirish kerak?
+====
+Bemorlarning soni ko'pligini
+====
+Xodimning yoshini va ish stajini
+====
+Bemorning imtiyozli toifasini
+====
+# Ombor roli berilganini va aniq omborga biriktirilganini
+++++
+Mahsulot ma'lumotnomaga kiritilgandan so'ng, u haqidagi qaysi ma'lumotlarni tahrirlash imkonsiz?
+====
+Faqat mahsulotning rasmi
+====
+Faqat mahsulotning izohi
+====
+Mahsulotning hamma ma'lumotini tahrirlash mumkin
+====
+# Ombor harakatlari boshlangach o'lchov birligi, turi va asosiy identifikatorlar
+++++
+Bitta klinikada submarkaziy omborlar soniga biror cheklov bormi?
+====
+Ha, ko'pi bilan bitta
+====
+Ha, ko'pi bilan uchta
+====
+Ha, ko'pi bilan o'nta
+====
+# Yo'q, cheklov yo'q
+++++
+Katta hamshira talabnomadagi mahsulotlarni qaysi ombordan so'rashi mumkin?
+====
+Faqat boshqa bo'limning omboridan
+====
+Faqat tashqi dorixonadan
+====
+# Markaziy yoki bo'limiga biriktirilgan submarkaziy ombordan
+====
+Faqat boshqa muassasaning omboridan
+++++
+Hamshira davolash kursi uchun dori vositalarini hisobdan chiqarayotganda rasmdagi kabi xatolik yuzaga kelmoqda. Bunga nima sabab bo'lishi mumkin va uni qanday bartaraf etish mumkin?
+====
+# Hamshira shu omborga biriktirilmagan, mudir/admin biriktirishi kerak
+====
+Bemor tashxisi noto'g'ri qo'yilgan, tashxisni o'zgartirish kerak
+====
+Dori narxi juda yuqori, narxni o'zgartirish kerak
+====
+Hamshiraning OneID hisobini qayta ro'yxatdan o'tkazish kerak
+++++
+Bitta katta hamshirani bo'limlarning bir nechta omboriga biriktirish mumkinmi?
+====
+Yo'q, faqat bitta omborga biriktiriladi
+====
+Yo'q, faqat markaziy omborga biriktiriladi
+====
+Ha, lekin ko'pi bilan ikkita omborga
+====
+# Ha, bir vaqtning o'zida bir nechta bo'lim omboriga biriktirish mumkin
+++++
+"Hamshira" rolidagi xodim tomonidan davolash kursi o'tkazilganda, mahsulotlar qaysi ombordan hisobdan chiqariladi?
+====
+# Hamshira biriktirilgan bo'lim omboridan
+====
+Markaziy ombordan
+====
+Eng yaqin dorixonadan
+====
+Bemorning shaxsiy omboridan
+++++
+Hamshira talabnomani shakllantirishda bo'lim omborida mavjud bo'lmagan mahsulotni ko'rsatishi mumkinmi?
+====
+Yo'q, faqat bo'lim omborida mavjud mahsulot ko'rsatiladi
+====
+Ha, hech qanday cheklovsiz istalgan mahsulotni
+====
+Yo'q, talabnoma faqat direktor tomonidan shakllantiriladi
+====
+# Ha, agar u markaziy yoki yuqori omborda mavjud bo'lsa
+++++
+Mahsulotlarni sterilizatsiya qiluvchi xodimga qanday rol berish kerak?
+====
+# Sterilizatsiya bo'limi xodimi (Сотрудник ЦСО)
+====
+Laborant (Лаборант)
+====
+Ombor mudiri (Заведующий складом)
+====
+Registrator (Регистратор)
+++++
+Qanday mahsulotlar sterilizatsiyaga yuborilishi mumkin?
+====
+Bir martalik shprits va qo'lqoplar
+====
+# Ko'p martalik tibbiy asbob-uskunalar, buyumlar va bikslar
+====
+Dori vositalari va vaksinalar
+====
+Qon va siydik namunalari
+++++
+Laborant "Tayyor" holatidagi tahlil natijasini o'zgartirishi mumkinmi?
+====
+Ha, istalgan vaqtda mumkin
+====
+Ha, faqat 24 soat ichida
+====
+Ha, faqat bemor so'rasa
+====
+# Yo'q, Tayyor bo'lgach o'zgartirib bo'lmaydi
+++++
+Buyurtmani qidirish uchun shtrix-kodni chop etish qachondan boshlab mumkin bo'ladi?
+====
+Biomaterial laboratoriyaga yetib kelgandan keyin
+====
+Natija tayyor bo'lgandan keyin
+====
+Bemor to'lovni qilgandan keyin
+====
+# Shifokor buyurtma yaratib, u ro'yxatga olingan paytdan
+++++
+Laborant bir vaqtning o'zida bir nechta buyurtmalar uchun biomaterialning ommaviy olinishini qayd eta oladimi?
+====
+# Ha, bir nechta buyurtmani belgilab qayd etadi
+====
+Yo'q, har bir buyurtma alohida qayd etiladi
+====
+Yo'q, faqat shifokor qayd etadi
+====
+Ha, lekin ko'pi bilan ikkita buyurtmani
+++++
+Laborant bemorlarni tahlillarga yozish uchun tahlillar mavjudligini boshqara oladimi?
+====
+# Yo'q, buni faqat muassasa ma'muri qiladi
+====
+Ha, laborant tahlillarni yoqib-o'chira oladi
+====
+Ha, lekin faqat o'z smenasida
+====
+Ha, buni bemorning o'zi ilovada boshqaradi
+++++
+Agar klinikada jonli navbat sozlangan bo'lsa, laborant bemorlarni laboratoriyaga chaqirish uchun ushbu funksiyadan foydalana oladimi?
+====
+Yo'q, buni faqat registrator qiladi
+====
+Yo'q, laboratoriya uchun navbat umuman ishlamaydi
+====
+# Ha, foydalana oladi
+====
+Yo'q, faqat direktor chaqira oladi
+++++
+Ta'lim muassasasi o'quvchini sog'lomlashtirish oromgohiga yuborish uchun 086-sonli ma'lumotnomani so'ramoqda. Tizim funksionalidagi qaysi o'zgarish bunday ma'lumotnomani to'g'ri rasmiylashtirish imkonini beradi?
+====
+086-U shakli faqat universitetga kirish maqsadi uchun qoldirilgan
+====
+086-U ma'lumotnomasi tizimdan olib tashlangan, faqat qog'ozda beriladi
+====
+# 086-U da maqsad sifatida «Sog'lomlashtirish oromgohi uchun» bandi qo'shilgan
+====
+086-U da faqat «Sport musobaqasi uchun» bandi qo'shilgan
+++++
+SES 058-sonli xabarnomani tasdiqladi. DMEDda hujjat "Tasdiqlash kutilmoqda" holatida paydo bo'ldi. Muassasaning keyingi amalini ko'rsating.
+====
+# Mas'ul xodim ko'rib chiqib, tizimda yakuniy tasdiqlaydi
+====
+Hujjat avtomatik yakunlanadi, hech narsa qilish shart emas
+====
+Hujjatni o'chirib, qaytadan yaratish kerak
+====
+Bemorning o'zi ilovada tasdiqlaydi
+++++
+Nima uchun yopilgan kasallik varaqasida bemorlarning ish joyi aks etmasligi mumkin?
+====
+Ish joyi ma'lumoti faqat shifokor qo'lda yozganda chiqadi
+====
+Yopilgan varaqalarda ish joyi maxfiylik sababli doim yashiriladi
+====
+Ish joyi faqat bemor 60 yoshdan oshgan bo'lsa ko'rinadi
+====
+# Ma'lumot my.mehnat.uz dan olinadi; rasman ishlamasa yoki sinxronlanmasa chiqmaydi
+++++
+Poliklinikalar uchun kasallik varaqasi muddatlariga qanday cheklovlar mavjud?
+====
+Shifokor 15 kungacha, jami 30 kungacha, undan ortig'i bosh shifokor qarori
+====
+# Shifokor 5 kungacha, jami 10 kungacha, undan ortig'i mudir va VMK qarori
+====
+Shifokor 1 kungacha, jami 3 kungacha, cheklovsiz uzaytirish mumkin
+====
+Cheklov yo'q, shifokor istalgancha muddatga bera oladi
+++++
+Homiladorlik va tug'ish bo'yicha kasallik varaqasini tuzishda qanday o'ziga xos jihatlar mavjud?
+====
+12-haftadan 30 kalendar kunga beriladi
+====
+20-haftadan 60 kalendar kunga beriladi
+====
+# 30-haftadan (ko'p homilada 28-haftadan) 126 kalendar kunga beriladi
+====
+36-haftadan 200 kalendar kunga beriladi
+++++
+Haj/Umra ziyoratchilari uchun ma'lumotnoma yaratish huquqiga kim ega?
+====
+Faqat kassir
+====
+Faqat ombor mudiri
+====
+# Poliklinikaning vakolatli shifokori va tibbiy komissiya mas'ul xodimi
+====
+Faqat laborant va emlash hamshirasi
+++++
+DMED tizimida BI nimani anglatadi?
+====
+Basic Internet — internet tezligini o'lchash moduli
+====
+Billing Invoice — to'lov hisob-fakturalarini chop etish moduli
+====
+Biological Information — bemorning genetik ma'lumotlar bazasi
+====
+# Business Intelligence — ko'rsatkichlarni dashboardlarda tahlil qilish moduli
+++++
+BI jurnallaridagi ma'lumotlar qanday yangilanadi?
+====
+Faqat foydalanuvchi qo'lda yangilaganda
+====
+Faqat yilda bir marta
+====
+Hech qachon yangilanmaydi, ma'lumotlar o'zgarmaydi
+====
+# Kiritilgan ma'lumotlar asosida belgilangan davriylikda avtomatik
+++++
+Direktor roli orqali xodim profilini yaratishda "Xodim sizning tashkilotingizga tegishli emas" degan xatolik yuzaga keladi. Tizim ushbu xatolikni qanday sababga ko'ra ko'rsatadi?
+====
+Muassasada internet aloqasi sekin ishlayapti
+====
+Xodimning familiyasi juda uzun
+====
+# Xodim yagona mehnat tizimida shu muassasa shtatiga biriktirilmagan
+====
+Xodim tizimda bemor sifatida ro'yxatdan o'tmagan
+++++
+Agar xodim muassasadan bo'shab ketgan bo'lsa, uning hisobini nima qilish kerak?
+====
+Hisobni o'zgartirmasdan qoldirish
+====
+Hisobni boshqa xodimga berish
+====
+Xodimning bemor kartalarini o'chirish
+====
+# Faolsizlantirish (bloklash) va muassasa rollaridan chiqarish
+++++
+Muassasada nechta xodimga "Bosh shifokor" lavozimini berish mumkin?
+====
+Ikkita
+====
+Uchta
+====
+Cheklov yo'q
+====
+# Faqat bitta
+++++
+SSV hisobotlari bo'limida qanday rolga ega xodimlar ishlashi mumkin?
+====
+Faqat hamshira va laborant
+====
+Barcha xodimlar, rolidan qat'i nazar
+====
+Faqat kassir va ombor mudiri
+====
+# Statistik, Direktor / Bosh shifokor va huquqli mas'ul xodimlar
+++++
+Poliklinika yuborgan SSV hisoboti qayerga tushadi?
+====
+Faqat bemorning shaxsiy ilovasiga
+====
+Faqat muassasaning ichki arxiviga
+====
+Faqat soliq inspeksiyasiga
+====
+# TTB, viloyat SSB va SSV elektron hisobotlar tizimiga
+++++
+DMED mobil ilovasi kimlarga mo'ljallangan?
+====
+# Bemorlarga (fuqarolarga)
+====
+Faqat shifokorlarga
+====
+Faqat hamshiralarga
+====
+Faqat muassasa direktorlariga
+++++
+Bemor DMED mobil ilovasi orqali poliklinikaga biriktirilishi yoki biriktirilishini o'zgartirishi mumkinmi?
+====
+Yo'q, faqat poliklinikaga borib
+====
+Yo'q, faqat shifokor o'zgartiradi
+====
+Yo'q, faqat Call-markaz orqali
+====
+# Ha, ilova orqali onlayn
+++++
+Bemor tayyor tahlil natijalarini DMED mobil ilovasi orqali ko'rishi mumkinmi?
+====
+Yo'q, natijani faqat qog'ozda olish mumkin
+====
+Ha, lekin faqat tasdiqlanmagan natijalarni
+====
+# Ha, tasdiqlangan natijalarni ko'rish va yuklab olish mumkin
+====
+Yo'q, natijani faqat shifokor ko'ra oladi
+++++
+Bemor shifokorlar yozib bergan retseptlar ro'yxatini ko'ra oladimi?
+====
+Yo'q, retsept faqat dorixonada ko'rinadi
+====
+# Ha, ro'yxati, amal qilish muddati va QR-kodi bilan
+====
+Ha, faqat muddati o'tgan retseptlarni
+====
+Yo'q, retseptlarni faqat shifokor ko'radi
+++++
+Ota-ona farzandining ma'lumotlarini ilovada ko'rish uchun uning tibbiy kartasini biriktirishi mumkinmi?
+====
+Yo'q, bolaning kartasini biriktirish mumkin emas
+====
+Ha, faqat poliklinika direktori orqali
+====
+# Ha, farzandining hujjat ma'lumotlari orqali
+====
+Ha, faqat bola 18 yoshga to'lganda
+++++
+Shifoxonaga yotqizish tugagandan so'ng DMED mobil ilovasida qanday hujjat paydo bo'ladi?
+====
+Kassa cheki
+====
+Ombor talabnomasi
+====
+Navbat talonchasi
+====
+# Chiqaruv epikrizi
+++++
+Agar bemor yakunlangan qabullar ro'yxatida aslida ishtirok etmagan qabulni ko'rsa, nima qilish kerak?
+====
+E'tibor bermaslik, chunki bu odatiy holat
+====
+Qabulni o'zi o'chirib tashlash
+====
+Boshqa shifokorga murojaat qilib, qabulni qayta o'tkazish
+====
+# Ilova orqali shikoyat yuborish yoki qo'llab-quvvatlashga (@dmedcc_bot) murojaat qilish
