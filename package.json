@@ -1,0 +1,28 @@
+{
+  "name": "test-platform-v2",
+  "version": "2.0.0",
+  "description": "Zamonaviy test solish va yechish platformasi v2 (Render.com + Self-Ping + Persistence)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "test",
+    "quiz",
+    "render",
+    "keepalive",
+    "self-ping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^7.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
