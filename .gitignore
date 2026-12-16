@@ -7,3 +7,5 @@ data/
 desktop.ini
 *.ico
 *.zip
+# v2 o'zining alohida git repo'si (ildizdagi server.js uning nusxasi)
+v2/
