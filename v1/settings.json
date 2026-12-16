@@ -1,0 +1,7 @@
+{
+    "randomQuestions": true,
+    "randomVariants": true,
+    "timerSeconds": 60,
+    "showMemorize": true,
+    "showAnswers": true
+}

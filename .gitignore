@@ -1,0 +1,11 @@
+node_modules/
+.env
+data/
+*.log
+*.tmp.*
+.DS_Store
+desktop.ini
+*.ico
+*.zip
+# v2 o'zining alohida git repo'siga ega
+v2/

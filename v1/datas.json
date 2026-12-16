@@ -1,0 +1,1002 @@
+[
+    {
+        "question": "Audit sozi qaysi tilden alınǵan?",
+        "variants": [
+            "Latın tilinen",
+            "Ingliz tilinen",
+            "Fransuz tilinen",
+            "Arab tilinen"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "\"Auditor\" soziniń tikkeley awdarması ne?",
+        "variants": [
+            "Tıńlawshı",
+            "Tekseriwshi",
+            "Nazaratshı",
+            "Esapshı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Ózbekstanda auditorlıq nızamı qaysi jılı qabıl etilgen?",
+        "variants": [
+            "2000-jıl",
+            "1995-jıl",
+            "2003-jıl",
+            "1998-jıl"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Angliyada májburiy audit nızamı qaysi jılı shıǵarılǵan?",
+        "variants": [
+            "1862-jıl",
+            "1900-jıl",
+            "1937-jıl",
+            "1844-jıl"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "IFAC qashan shólkemlestirilgen?",
+        "variants": [
+            "1977-jıl",
+            "1985-jıl",
+            "1990-jıl",
+            "1972-jıl"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Frantsiyada audit nızamı qaysi jılı qabıl etilgen?",
+        "variants": [
+            "1969-jıl",
+            "1975-jıl",
+            "1980-jıl",
+            "1962-jıl"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq tekseriw kim menen shartnama tiykarında ótkeriledi?",
+        "variants": [
+            "Xızmat alıwshı kárxana menen",
+            "Salıq organı menen",
+            "Bank menen",
+            "Mámleket menen"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Sırtqı audit kim tárepinen ámelge asırıladı?",
+        "variants": [
+            "Gárezsiz auditorlar",
+            "Kárxana xızmеtkerleri",
+            "Salıq inspektorı",
+            "Bank xızmеtkerleri"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Ishki audit kim mápine xızmet etedi?",
+        "variants": [
+            "Kárxananıń ózine",
+            "Mámlеketkе",
+            "Bankqa",
+            "Aktsiyanerlerge"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq litsenziya ne?",
+        "variants": [
+            "Audit etiw huqıqı",
+            "Diplom",
+            "Salıq guwáhnamаsı",
+            "Bank ruxsatı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq risk ne?",
+        "variants": [
+            "Durıs emes juwmaq beriw",
+            "Kárxana zıyanı",
+            "Baha ózgeriwi",
+            "Kredit qáwipi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Audit juwmaǵı kim tárepinen imzalanadı?",
+        "variants": [
+            "Auditor tárepinen",
+            "Direktor tárepinen",
+            "Buxgalter tárepinen",
+            "Salıqshı tárepinen"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Jiddiylıq (materiallıq) shegarası nimeni belgileydi?",
+        "variants": [
+            "Muhim qáteler shegarasın",
+            "Audit bahasın",
+            "Tekseriw múddetin",
+            "Hújiyetler sanın"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditor xızmat alıwshı haqqında kupıya maǵlıwmatlardı kimge ashıq etiw múmkin?",
+        "variants": [
+            "Hesh kimge",
+            "Raqiplerge",
+            "Jámiyet-shilikke",
+            "Basqa auditorǵa"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq standartlar ne?",
+        "variants": [
+            "Audit qaǵıydaları toplаmı",
+            "Nızam",
+            "Shartnama",
+            "Buyruq"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Pul qarajatları auditinde ne tekseriledi?",
+        "variants": [
+            "Kassa ha'm bank operatsiyaları",
+            "Tek ǵana naqd pul",
+            "Tek ǵana kredit",
+            "Tek ǵana valyuta"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Tiykarǵı qurallar amortizatsiyası ne?",
+        "variants": [
+            "Eskі bahаnı kóshiriw",
+            "Jańa ásbap satıp alıw",
+            "Óndiw shıǵınları",
+            "Ijara tólewi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Inventarizatsiya ne maqsette ótkeriledi?",
+        "variants": [
+            "Mulk barlıǵın tekseriw",
+            "Xızmetkerlerdi bahalaw",
+            "Reje dúziw",
+            "Salıq esaplaw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Debitorlıq qarz ne?",
+        "variants": [
+            "Kárxanaǵa qarzdarlar summası",
+            "Kárxana qarzı",
+            "Bank krediti",
+            "Salıq qarzı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Kreditorlıq qarz ne?",
+        "variants": [
+            "Kárxananıń basqalarǵa qarzı",
+            "Kárxanaǵa qarzdarlar",
+            "Bank esap beti",
+            "Ustav kapitalı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Audit rejesi ne?",
+        "variants": [
+            "Tekseriw baǵdarlaması",
+            "Kárxana rejesi",
+            "Salıq rejesi",
+            "Islep shıǵarıw rejesi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq dalil ne?",
+        "variants": [
+            "Juwmaq ushın tiykar",
+            "Sud hújiyeti",
+            "Salıq guwáhnamаsı",
+            "Shartnama"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Tańlap tekseriw usılı ne?",
+        "variants": [
+            "Bólimin tekserip ulıwmalastırıw",
+            "Hámmesin tekseriw",
+            "Tosadiy tekseriw",
+            "Tek ǵana irі operatsiyalar"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq juwmaqlardıń eń jaqsı túri qaysı?",
+        "variants": [
+            "Shartsız іjabіy",
+            "Shartlі іjabіy",
+            "Salbіy",
+            "Rad etiw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Nomoddiy aktivlerge mısal?",
+        "variants": [
+            "Patent ha'm litsenziya",
+            "Mashina",
+            "Bina",
+            "Tovar zapası"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Ózbekstan Auditorlar palatasınıń shólkemlestirilgen jılı?",
+        "variants": [
+            "2000-jıl",
+            "1995-jıl",
+            "2003-jıl",
+            "1999-jıl"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq iskerlitte halallıq printsipi ne?",
+        "variants": [
+            "Durıs maǵlıwmat beriw",
+            "Tez islew",
+            "Kóp tabıw",
+            "Arzan xızmet"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Buxgalteriya esap siyasatı ne?",
+        "variants": [
+            "Esap juritiw usılları",
+            "Salıq tólew tártibi",
+            "Jumıs haqı sisteması",
+            "Finanslıq reje"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq tekseriw qashan tamаmlanadı?",
+        "variants": [
+            "Juwmaq imzalanǵanda",
+            "Qáteler tabılǵanda",
+            "Hújiyetler kórilgende",
+            "Reje dúzilgende"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "AQShta audit standartları qanday qısqartpa menen ataladı?",
+        "variants": [
+            "GAAS",
+            "GAAP",
+            "IFAC",
+            "ISA"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Finanslıq esabat ne?",
+        "variants": [
+            "Kárxana finanslıq jaǵdayı haqqında axborat",
+            "Jumıs rejesi",
+            "Xızmetkerler dizimi",
+            "Islep shıǵarıw esabatı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Qaysi hújiyet auditordıń islew tiykarı esaplanadı?",
+        "variants": [
+            "Shartnama",
+            "Buyruq",
+            "Nızam",
+            "Nizam"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq esabat kimge usınıladı?",
+        "variants": [
+            "Xızmat alıwshı basshılıǵına",
+            "Salıq organına",
+            "Bankqa",
+            "Sudqa"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Jumıs haqı auditi nimeni tekseredi?",
+        "variants": [
+            "Tólewlerdiń durıslıǵın",
+            "Xızmetkerler sanın",
+            "Jumıs waqtın",
+            "Miynet kitapshaların"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Finanslıq investitsiyalarǵa ne kiredi?",
+        "variants": [
+            "Aktsiya ha'm obligatsiyalar",
+            "Mashinalar",
+            "Binalar",
+            "Shikizat"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditor kim?",
+        "variants": [
+            "Gárezsiz tekseriwshi qánige",
+            "Mámleket xızmеtkeri",
+            "Bank inspektorı",
+            "Salıqshı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Audit ótkeziw ushın ne záriyr?",
+        "variants": [
+            "Shartnama ha'm litsenziya",
+            "Tek ǵana buyruq",
+            "Tek ǵana litsenziya",
+            "Tek ǵana diplom"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq tańlap tekseriw kim tárepinen ótkeriledi?",
+        "variants": [
+            "Auditor tárepinen",
+            "Buxgalter tárepinen",
+            "Direktor tárepinen",
+            "Salıqshı tárepinen"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Balans ne?",
+        "variants": [
+            "Aktiv ha'm passivlar jadvali",
+            "Payda esabatı",
+            "Pul aǵımı esabatı",
+            "Salıq deklaratsiyası"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Tiykarǵı qurallar dep nege aytıladı?",
+        "variants": [
+            "Uzaq múddetli zatlıq aktivler",
+            "Pul qarajatları",
+            "Tovar zapası",
+            "Qısqa múddetli kreditler"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq xızmet haqın kim tóleydi?",
+        "variants": [
+            "Xızmat alıwshı kárxana",
+            "Mámleket",
+            "Bank",
+            "Salıq organı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Kapital qurilıs auditi nimeni tekseredi?",
+        "variants": [
+            "Qurilıs shıǵınların",
+            "Qurilıs sapasın",
+            "Arxitektura rejesіn",
+            "Qurilıs múddetіn"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Xısusiy kapitalǵa ne kiredi?",
+        "variants": [
+            "Ustav ha'm zapas kapitalı",
+            "Kreditler",
+            "Debitorlıq qarzlar",
+            "Tiykarǵı qurallar"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Audit qanday tarmaqlар ushın záriyr?",
+        "variants": [
+            "Barlıq ekonomikalıq tarmaqlar",
+            "Tek ǵana bank tarmаǵında",
+            "Tek ǵana sanaatta",
+            "Tek ǵana sawdada"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Zapas fondlar ne maqsette shólkemlestiriledi?",
+        "variants": [
+            "Zapas qarajat saqlаw",
+            "Salıq tólew ushın",
+            "Kredit alıw ushın",
+            "Dividendler ushın"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq protsedura ne?",
+        "variants": [
+            "Audit orınlaw tártibi",
+            "Kárxana tártip-qaǵıydası",
+            "Nızamlıq talap",
+            "Esap forması"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Salıq auditi ne maqsette ótkeriledi?",
+        "variants": [
+            "Salıq durıslıǵın tekseriw",
+            "Salıqdı azaytıw",
+            "Salıq imtiyazı alıw",
+            "Salıq organın nazarat etiw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Buxgalteriya esabı ne?",
+        "variants": [
+            "Finanslıq operatsiyalardı qayd etiw",
+            "Audit ótkeziw",
+            "Reje dúziw",
+            "Nazarat etiw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq baǵdarlama ne?",
+        "variants": [
+            "Tekseriw wazıypaları dizimi",
+            "Kompyuter baǵdarlaması",
+            "Kárxana rejesi",
+            "Salıq jadvali"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq teksеriwde \"baqlаw\" usılı ne?",
+        "variants": [
+            "Jarayanlardı tikkeley baqlаw",
+            "Hújiyet oqıw",
+            "San esaplaw",
+            "Intervyu ótkeziw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Naqd pul auditi dawamında ne ótkeriledi?",
+        "variants": [
+            "Kassanı inventarizatsiya etiw",
+            "Bank kóshirmesіn tallaw",
+            "Salıq esaplaw",
+            "Qarz tekseriw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "\"Price Waterhouse Coopers\" qaysi mámleketke tiyisli firma?",
+        "variants": [
+            "Angliya-Amerika",
+            "Germaniya-Yaponiya",
+            "Frantsiya-Italiya",
+            "Shotlandiya-Kanada"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Germaniyada auditorlıq organı ne dep ataladı?",
+        "variants": [
+            "Auditorlar Palatası",
+            "Esap palatası",
+            "Qarzı ministrligi",
+            "Bank nazarat organı"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq etika ne?",
+        "variants": [
+            "Kásiplik axlaq qaǵıydaları",
+            "Nızamlıq talap",
+            "Finanslıq qaǵıyda",
+            "Audit shartnaması"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Tastıyıqlawshı audit nimeni tekseredi?",
+        "variants": [
+            "Esap registrleri ha'm hújiyetler",
+            "Tek ǵana balans",
+            "Tek ǵana bank esabın",
+            "Tek ǵana salıq"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq tekseriwde \"tastıyıqlaw\" usılı ne?",
+        "variants": [
+            "Úshinshi shaxstan maǵlıwmat soraw",
+            "Hújiyet imzalaw",
+            "San tekseriw",
+            "Inventarizatsiya ótkeziw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "\"Deloitte and Touche\" qaysi mámleketke tiyisli?",
+        "variants": [
+            "Amerika-Yaponiya",
+            "Angliya-Amerika",
+            "Shotlandiya",
+            "Germaniya-Frantsiya"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq juwmaq qanday hújiyet esaplanadı?",
+        "variants": [
+            "Rasmiy professional hújiyet",
+            "Shartnama",
+            "Buyruq",
+            "Arza"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq risk komponentlerine qaysı kiredi?",
+        "variants": [
+            "Ishki qáwip",
+            "Bazar qáwipi",
+            "Valyuta qáwipi",
+            "Kredit qáwipi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Ózbekstanda milliy auditorlıq standartlar islep shıǵıla baslanǵanı?",
+        "variants": [
+            "1999-jıldan",
+            "1995-jıldan",
+            "2001-jıldan",
+            "2003-jıldan"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "\"Ernst and Young\" auditorlıq firması qayerden?",
+        "variants": [
+            "Shotlandiya",
+            "Amerika",
+            "Germaniya",
+            "Frantsiya"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq teksеriwde \"esaplaw\" usılı ne?",
+        "variants": [
+            "Sanlardі qayta tekseriw",
+            "Baqlаw",
+            "Intervyu",
+            "Tastıyıqlaw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Finanslıq esabatta tiykarǵı printsip ne?",
+        "variants": [
+            "Haqqanіylіq",
+            "Kupıyalıq",
+            "Tezkorlіq",
+            "Arzanlіq"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq shartnama qanday hújiyet?",
+        "variants": [
+            "Audit shartların belgіlewshі hújiyet",
+            "Litsenziya",
+            "Nızam",
+            "Nizam"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Buxgalteriya balansı qanday dúziliskey iye?",
+        "variants": [
+            "Aktiv ha'm passiv qısmnan",
+            "Dáramat ha'm shıǵınnan",
+            "Kirіs ha'm shıǵısnan",
+            "Debet ha'm kreditten"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq tekseriw basqıshları qaysi tártipte baradı?",
+        "variants": [
+            "Rejeleshtiriw — tekseriw — juwmaq",
+            "Juwmaq — tekseriw — rejeleshtiriw",
+            "Tekseriw — rejeleshtiriw — juwmaq",
+            "Juwmaq — rejeleshtiriw — tekseriw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditordıń tiykarǵı wazıypası ne?",
+        "variants": [
+            "Esabatlar haqqanіylіgіn tastıyıqlaw",
+            "Salıq esaplaw",
+            "Reje dúzіw",
+            "Xızmetkerlerdi basqarıw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Islep shıǵarıw zapaslarına ne kiredi?",
+        "variants": [
+            "Shikizat ha'm materiallar",
+            "Mashinalar",
+            "Binalar",
+            "Kompyuterler"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Esap-kitaplar auditi ne tekseredi?",
+        "variants": [
+            "Debitor ha'm kreditor qarzlar",
+            "Tek ǵana pul awdarmaları",
+            "Tek ǵana import",
+            "Tek ǵana eksport"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Audit ótkeziw aldınan auditor ne qıladı?",
+        "variants": [
+            "Kárxana iskerligіn úyrenedi",
+            "Juwmaq jazadı",
+            "Litsenziya beredi",
+            "Salıq tóleydi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq tekseriw nátiyjesinde qanday hújiyet tayarlanadı?",
+        "variants": [
+            "Auditorlıq juwmaq",
+            "Salıq deklaratsiyası",
+            "Islep shıǵarıw esabatı",
+            "Finanslıq reje"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Amortizatsiya ne maqsette esaplanadı?",
+        "variants": [
+            "Tiykarǵı qurallar eskiriwіn áks ettіrіw ushın",
+            "Salıq azaytıw ushın",
+            "Payda asırıw ushın",
+            "Qarz tólew ushın"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq iskerlitte \"gárezsizlik\" ne ushın muhim?",
+        "variants": [
+            "Ob'ektiv juwmaq beriw ushın",
+            "Tez islew ushın",
+            "Kóp dáramat alıw ushın",
+            "Litsenziya alıw ushın"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Frantsiyada auditorlar qanday ataladı?",
+        "variants": [
+            "Shotlar boyınsha komissar",
+            "Ant ishken buxgalter",
+            "Xojalıq nazaratshı",
+            "Jámiyet buxgalteri"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Sap payda qanday esaplanadı?",
+        "variants": [
+            "Dáramat minus shıǵın ha'm salıq",
+            "Tek ǵana dáramat",
+            "Tek ǵana shıǵın",
+            "Dáramat minus amortizatsiya"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq teksеriwde \"soraw\" usılı ne?",
+        "variants": [
+            "Xızmetkerlerden awızеkі yamasa jazba maǵlıwmat alıw",
+            "Hújiyet tallawı",
+            "Baqlаw",
+            "Inventarizatsiya"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "\"KPMG\" auditorlıq firması qanday firmalar toparına kiredi?",
+        "variants": [
+            "Úlken beslik",
+            "Úlken onlıq",
+            "Úlken jigirmalıq",
+            "Úlken elliwlik"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Mámleket finanslıq nazaratınıń joqarı organı qanday ataladı?",
+        "variants": [
+            "Esap palatası",
+            "Salıq basqarması",
+            "Oraylıq bank",
+            "Qarzı ministrligi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlıq teksеriwde \"tallaw protsedurası\" ne?",
+        "variants": [
+            "Kórsеtkіshlеrdі salıstırıw",
+            "Barlıq hújiyet tekseriw",
+            "Xızmetker sorawı",
+            "Kassa inventarizatsiyası"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Qaysi mámlekettte buxgalterlіk esap standartları FASB tárepіnen tastіyіqlanadі?",
+        "variants": [
+            "AQShta",
+            "Angliyada",
+            "Germaniyada",
+            "Frantsiyada"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq ámelіyat boyіnsha xalіq aralіq komitet qanday qіsqartpada ataladі?",
+        "variants": [
+            "IAPC",
+            "IFAC",
+            "GAAS",
+            "FASB"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditor kárxana basshіlіǵіna boyіsіnіwі kerekpe?",
+        "variants": [
+            "Yaq, gárezsіz bolіwі kerek",
+            "Áwet, hár daіm",
+            "Kеydе",
+            "Tek ǵana basshі ruxsatında"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Xısusiy kapital auditi nimeni tekseredi?",
+        "variants": [
+            "Ustav ha'm zapas kapitalın",
+            "Tek ǵana kreditlerdi",
+            "Tek ǵana qarzlardі",
+            "Tek ǵana dividendlerdi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq standartlarda \"Rejeleshtіrіw\" bólіmіnіń sanі?",
+        "variants": [
+            "300-399",
+            "100-199",
+            "400-499",
+            "500-599"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Bas dapter ne?",
+        "variants": [
+            "Barlіq shotlar jámі qayd kіtabі",
+            "Kassa kіtabі",
+            "Mulk dapterі",
+            "Jumіs haqі jadvali"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "AQShta ant іshken buxgalterler іnstіtutі qanday qіsqartpada ataladі?",
+        "variants": [
+            "AICPA",
+            "FASB",
+            "GAAS",
+            "IFAC"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Іshkі nazarat sіsteması nátіyjеlі bolsa auditor ne qіladі?",
+        "variants": [
+            "Tekseriw hájіmіn azaytadі",
+            "Tekserіwdі bіykar etedі",
+            "Tekseriw hájіmіn asіradі",
+            "Jańa shartnama dúzedі"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq juwmaqlardіń salbіy túrі qashan berіledі?",
+        "variants": [
+            "Esabat jіddіy túrde durіs emes bolǵanda",
+            "Kіshі qáte bolǵanda",
+            "Salіq qátesі bolǵanda",
+            "Hújiyet joqlіǵіnda"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Tańlap teksеrіwde \"ulіwma toplam\" ne?",
+        "variants": [
+            "Teksеrіlеtugіn barlіq ob'ektler jіyіndіsі",
+            "Tańlanǵan hújіyetler",
+            "Auditor dúzgen dіzіm",
+            "Juwmaq hújіyetlerі"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Xіtoyda auditorlіq mámurіyatі qaysi jіlі jaratіlǵan?",
+        "variants": [
+            "1982-jіl",
+            "1990-jіl",
+            "1975-jіl",
+            "1985-jіl"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq iskerlitte \"kompetentlіlіk\" ne?",
+        "variants": [
+            "Jetkіlіklі bіlіm ha'm tájіrіybe",
+            "Tez іslew",
+            "Kóp xіzmet kórsetіw",
+            "Arzan bolіw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Ózbekstanda auditorlіq attestatsiya ne maqsette ótkerіledі?",
+        "variants": [
+            "Auditorlіq huqіqіn tastіyіqlaw ushіn",
+            "Salіq tólew ushіn",
+            "Litsenziya bіykar etіw ushіn",
+            "Diplom alіw ushіn"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Kvestorlar kіm edі?",
+        "variants": [
+            "Rіm іmperіyasіnda qarzі nazarаtshі mansapdarlar",
+            "Gretsiya paylasofları",
+            "Ingliz auditorları",
+            "Fransuz buxgalterlеrі"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq tekserіwde \"tastіyіqlawshі audit\" ne tekserеdі?",
+        "variants": [
+            "Esap regіstrlerі ha'm hújіyetlеrdі",
+            "Tek ǵana basqarіw qararlаrіn",
+            "Tek ǵana strategіyalіq rejelerdi",
+            "Tek ǵana kadrlar máselesіn"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "1929-1933 jіllar jáhán ekonomіkalіq іnqіrazі auditorlіqqa qanday tásіr etkеn?",
+        "variants": [
+            "Auditorlіq talabіn kúsheytіrgen",
+            "Auditorlіqdі bіykar etken",
+            "Auditorlіq arzanlaǵan",
+            "Auditorlіq sheklengen"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq tekserіwdі kіm buyіrtpadі?",
+        "variants": [
+            "Kárxana іyesі yamasa aktsiyanerler",
+            "Salіq organі",
+            "Bank",
+            "Prokuratura"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Audit ótkerіw jіyіlіgі qanday?",
+        "variants": [
+            "Ádette jіlіna bіr mártе",
+            "Hár úsh ayda",
+            "Hár ayda",
+            "Hár bes jіlda"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditor professional sіrі boyіnsha qanday májburіyat aladі?",
+        "variants": [
+            "Kupіya maǵlіwmatlardі ashіq etpeslіk",
+            "Barlіq maǵlіwmat berіw",
+            "Mámleketkе xabar berіw",
+            "Tek ǵana juwmaqta jazіw"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq juwmaq qashan kúshke kіredі?",
+        "variants": [
+            "Auditor іmzası qoyіlǵanda",
+            "Direktor іmzalaǵanda",
+            "Salіq organі tastіyіqlaǵanda",
+            "Sud qararіnan keyіn"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Auditorlіq iskerliginіń tіykarǵі socіallіq wazіypasі ne?",
+        "variants": [
+            "Finanslіq esabatlarǵa іsenіm oyatіw",
+            "Salіq jіyіw",
+            "Kredit berіw",
+            "Bahаlardі nazarat etіw"
+        ],
+        "correct": 0
+    }
+]
